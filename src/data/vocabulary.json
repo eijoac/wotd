@@ -1,0 +1,453 @@
+[
+    {
+        "id": "elem-1",
+        "word": "curious",
+        "levels": [
+            "Elementary"
+        ],
+        "partOfSpeech": "adjective",
+        "pronunciation": {
+            "ipa": "/ˈkjʊr.i.əs/",
+            "us": "https://api.dictionaryapi.dev/media/pronunciations/en/curious-us.mp3",
+            "uk": "https://api.dictionaryapi.dev/media/pronunciations/en/curious-uk.mp3"
+        },
+        "definition": "Eager to know or learn something.",
+        "examples": [
+            "The curious cat looked inside the box.",
+            "She was curious about where the road went."
+        ],
+        "synonyms": [
+            "inquisitive",
+            "interested"
+        ],
+        "antonyms": [
+            "indifferent",
+            "uninterested"
+        ],
+        "etymology": "From Latin 'curiosus' meaning careful or diligent.",
+        "mnemonic": "Curious George is always eager to learn!"
+    },
+    {
+        "id": "elem-2",
+        "word": "brave",
+        "levels": [
+            "Elementary"
+        ],
+        "partOfSpeech": "adjective",
+        "pronunciation": {
+            "ipa": "/breɪv/",
+            "us": "",
+            "uk": ""
+        },
+        "definition": "Ready to face and endure danger or pain; showing courage.",
+        "examples": [
+            "The brave firefighter saved the cat.",
+            "Be brave and tell the truth."
+        ],
+        "synonyms": [
+            "courageous",
+            "fearless"
+        ],
+        "antonyms": [
+            "cowardly",
+            "fearful"
+        ],
+        "etymology": "From French 'brave', meaning splendid or valiant.",
+        "mnemonic": "Brave starts with B, like Bear. Be brave like a bear."
+    },
+    {
+        "id": "elem-3",
+        "word": "ancient",
+        "levels": [
+            "Elementary"
+        ],
+        "partOfSpeech": "adjective",
+        "pronunciation": {
+            "ipa": "/ˈeɪn.ʃənt/",
+            "us": "",
+            "uk": ""
+        },
+        "definition": "Belonging to the very distant past and no longer in existence.",
+        "examples": [
+            "They visited the ancient ruins.",
+            "This tree is ancient."
+        ],
+        "synonyms": [
+            "old",
+            "antique"
+        ],
+        "antonyms": [
+            "modern",
+            "new",
+            "recent"
+        ],
+        "etymology": "From Old French 'ancien'.",
+        "mnemonic": "Ancient sounds like 'ant', ants have been around forever."
+    },
+    {
+        "id": "elem-4",
+        "word": "delight",
+        "levels": [
+            "Elementary"
+        ],
+        "partOfSpeech": "noun",
+        "pronunciation": {
+            "ipa": "/dɪˈlaɪt/",
+            "us": "",
+            "uk": ""
+        },
+        "definition": "Great pleasure.",
+        "examples": [
+            "The new toy was a delight to the children.",
+            "She laughed with delight."
+        ],
+        "synonyms": [
+            "joy",
+            "happiness",
+            "pleasure"
+        ],
+        "antonyms": [
+            "misery",
+            "displeasure",
+            "sorrow"
+        ],
+        "etymology": "From Old French 'delit'.",
+        "mnemonic": "De-light makes everything bright and happy."
+    },
+    {
+        "id": "elem-5",
+        "word": "generous",
+        "levels": [
+            "Elementary"
+        ],
+        "partOfSpeech": "adjective",
+        "pronunciation": {
+            "ipa": "/ˈdʒɛn.ər.əs/",
+            "us": "",
+            "uk": ""
+        },
+        "definition": "Showing a readiness to give more of something than is strictly necessary or expected.",
+        "examples": [
+            "He was generous with his time.",
+            "A generous donation to charity."
+        ],
+        "synonyms": [
+            "liberal",
+            "bountiful",
+            "kind"
+        ],
+        "antonyms": [
+            "selfish",
+            "stingy",
+            "greedy"
+        ],
+        "etymology": "From Latin 'generosus', meaning of noble birth.",
+        "mnemonic": "Genie-rous: Like a genie granting wishes freely."
+    },
+    {
+        "id": "sat-1",
+        "word": "serendipity",
+        "levels": [
+            "SAT",
+            "GRE"
+        ],
+        "partOfSpeech": "noun",
+        "pronunciation": {
+            "ipa": "/ˌsɛr.ənˈdɪp.ɪ.ti/",
+            "us": "",
+            "uk": ""
+        },
+        "definition": "The occurrence of events by chance in a happy or beneficial way.",
+        "examples": [
+            "By serendipity, Mia found a $10 bill on her walk.",
+            "Their first meeting at the cafe was pure serendipity."
+        ],
+        "synonyms": [
+            "happy accident",
+            "fluke",
+            "windfall"
+        ],
+        "antonyms": [
+            "misfortune",
+            "bad luck"
+        ],
+        "etymology": "Coined by Horace Walpole (1754) after 'The Three Princes of Serendip'.",
+        "mnemonic": "Picture Serena 'dipping' into a box and pulling out a surprise: Serena + dip + -ity -> serendipity = a lucky find."
+    },
+    {
+        "id": "sat-2",
+        "word": "ephemeral",
+        "levels": [
+            "SAT",
+            "GRE"
+        ],
+        "partOfSpeech": "adjective",
+        "pronunciation": {
+            "ipa": "/əˈfɛm.ər.əl/",
+            "us": "",
+            "uk": ""
+        },
+        "definition": "Lasting for a very short time.",
+        "examples": [
+            "Fashions are ephemeral, changing with every season.",
+            "The beauty of a sunset is ephemeral."
+        ],
+        "synonyms": [
+            "transitory",
+            "fleeting",
+            "short-lived"
+        ],
+        "antonyms": [
+            "permanent",
+            "enduring",
+            "eternal"
+        ],
+        "etymology": "From Greek 'ephemeros', meaning lasting only one day.",
+        "mnemonic": "Ephemeral sounds like 'femur' (bone). Bones last long, but 'e-femur-al' is the opposite!"
+    },
+    {
+        "id": "sat-3",
+        "word": "superfluous",
+        "levels": [
+            "SAT",
+            "GRE"
+        ],
+        "partOfSpeech": "adjective",
+        "pronunciation": {
+            "ipa": "/suˈpɜr.flu.əs/",
+            "us": "",
+            "uk": ""
+        },
+        "definition": "Unnecessary, especially through being more than enough.",
+        "examples": [
+            "The report was marred by superfluous details.",
+            "Please avoid superfluous comments."
+        ],
+        "synonyms": [
+            "surplus",
+            "redundant",
+            "excess"
+        ],
+        "antonyms": [
+            "essential",
+            "necessary",
+            "required"
+        ],
+        "etymology": "From Latin 'superfluus', meaning running over.",
+        "mnemonic": "Super + Flu (flow). Overflowing, so it's extra and not needed."
+    },
+    {
+        "id": "sat-4",
+        "word": "benevolent",
+        "levels": [
+            "SAT"
+        ],
+        "partOfSpeech": "adjective",
+        "pronunciation": {
+            "ipa": "/bəˈnɛv.əl.ənt/",
+            "us": "",
+            "uk": ""
+        },
+        "definition": "Well meaning and kindly.",
+        "examples": [
+            "A benevolent smile.",
+            "The benevolent fund helps those in need."
+        ],
+        "synonyms": [
+            "kind",
+            "kindly",
+            "kindhearted"
+        ],
+        "antonyms": [
+            "malevolent",
+            "unkind",
+            "cruel"
+        ],
+        "etymology": "From Latin 'bene' (well) + 'volens' (wishing).",
+        "mnemonic": "Bene = Good (Benefit). Volent = Will. Good will."
+    },
+    {
+        "id": "sat-5",
+        "word": "candid",
+        "levels": [
+            "SAT"
+        ],
+        "partOfSpeech": "adjective",
+        "pronunciation": {
+            "ipa": "/ˈkæn.dɪd/",
+            "us": "",
+            "uk": ""
+        },
+        "definition": "Truthful and straightforward; frank.",
+        "examples": [
+            "His responses were remarkably candid.",
+            "To be candid, I don't think it will work."
+        ],
+        "synonyms": [
+            "frank",
+            "outspoken",
+            "honest"
+        ],
+        "antonyms": [
+            "secretive",
+            "guarded",
+            "insincere"
+        ],
+        "etymology": "From Latin 'candidus', meaning white (associated with purity/truth).",
+        "mnemonic": "Candid camera shows people truthfully as they are."
+    },
+    {
+        "id": "gre-1",
+        "word": "obfuscate",
+        "levels": [
+            "GRE",
+            "LSAT"
+        ],
+        "partOfSpeech": "verb",
+        "pronunciation": {
+            "ipa": "/ˈɒb.fʌsˌkeɪt/",
+            "us": "",
+            "uk": ""
+        },
+        "definition": "To render obscure, unclear, or unintelligible.",
+        "examples": [
+            "The politician used jargon to obfuscate the truth.",
+            "Do not obfuscate the issue with irrelevant details."
+        ],
+        "synonyms": [
+            "confuse",
+            "blur",
+            "muddle"
+        ],
+        "antonyms": [
+            "clarify",
+            "elucidate",
+            "explain"
+        ],
+        "etymology": "From Latin 'obfuscare', meaning to darken.",
+        "mnemonic": "Obfuscate sounds like 'obstacle'. Putting obstacles in the way of understanding."
+    },
+    {
+        "id": "gre-2",
+        "word": "laconic",
+        "levels": [
+            "GRE",
+            "SAT"
+        ],
+        "partOfSpeech": "adjective",
+        "pronunciation": {
+            "ipa": "/ləˈkɒn.ɪk/",
+            "us": "",
+            "uk": ""
+        },
+        "definition": "Using very few words.",
+        "examples": [
+            "His laconic reply suggested a lack of interest.",
+            "The laconic cowboy simply nodded."
+        ],
+        "synonyms": [
+            "brief",
+            "concise",
+            "terse"
+        ],
+        "antonyms": [
+            "verbose",
+            "loquacious",
+            "wordy"
+        ],
+        "etymology": "From Greek 'Lakonikos', referring to the Spartans who were known for brevity.",
+        "mnemonic": "Laconic sounds like 'Lake'. A lake is calm and quiet, doesn't say much."
+    },
+    {
+        "id": "gre-3",
+        "word": "garrulous",
+        "levels": [
+            "GRE"
+        ],
+        "partOfSpeech": "adjective",
+        "pronunciation": {
+            "ipa": "/ˈɡær.ə.ləs/",
+            "us": "",
+            "uk": ""
+        },
+        "definition": "Excessively talkative, especially on trivial matters.",
+        "examples": [
+            "The garrulous neighbor kept me talking for hours.",
+            "He became garrulous after a few drinks."
+        ],
+        "synonyms": [
+            "talkative",
+            "loquacious",
+            "voluble"
+        ],
+        "antonyms": [
+            "taciturn",
+            "reticent",
+            "quiet"
+        ],
+        "etymology": "From Latin 'garrulus', meaning chattering.",
+        "mnemonic": "Garrulous -> Gary rules us (by talking too much)."
+    },
+    {
+        "id": "gre-4",
+        "word": "equivocate",
+        "levels": [
+            "GRE",
+            "LSAT"
+        ],
+        "partOfSpeech": "verb",
+        "pronunciation": {
+            "ipa": "/ɪˈkwɪv.ə.keɪt/",
+            "us": "",
+            "uk": ""
+        },
+        "definition": "Use ambiguous language so as to conceal the truth or avoid committing oneself.",
+        "examples": [
+            "When asked about his tax plan, the candidate started to equivocate.",
+            "Don't equivocate with me, I want a straight answer."
+        ],
+        "synonyms": [
+            "prevaricate",
+            "hedge",
+            "vacillate"
+        ],
+        "antonyms": [
+            "confront",
+            "clarify",
+            "be honest"
+        ],
+        "etymology": "From Latin 'aequivocus' (equal voice/ambiguous).",
+        "mnemonic": "Equi (equal) + Vocal (voice). Saying two things with equal voice, confusing the listener."
+    },
+    {
+        "id": "gre-5",
+        "word": "mitigate",
+        "levels": [
+            "GRE",
+            "LSAT"
+        ],
+        "partOfSpeech": "verb",
+        "pronunciation": {
+            "ipa": "/ˈmɪt.ɪ.ɡeɪt/",
+            "us": "",
+            "uk": ""
+        },
+        "definition": "Make less severe, serious, or painful.",
+        "examples": [
+            "He wanted to mitigate misery in the world.",
+            "Drainage schemes have helped to mitigate this problem."
+        ],
+        "synonyms": [
+            "alleviate",
+            "reduce",
+            "diminish"
+        ],
+        "antonyms": [
+            "aggravate",
+            "intensify",
+            "exacerbate"
+        ],
+        "etymology": "From Latin 'mitigatus' (softened).",
+        "mnemonic": "Mitigate -> Mitt (glove). Catching a ball with a mitt softens the blow."
+    }
+]
